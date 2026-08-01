@@ -6,10 +6,10 @@
   <meta name="theme-color" content="#f7f1df">
   <title>Galgenmännchen</title>
   <style>
-    :root { --paper:#fff8e7; --ink:#343448; --blue:rgba(94,167,214,.18); --red:#c6545f; --green:#3f8068; --soft:#fffdf7; --violet:#7063ae; --violet-soft:#e4ddfa; --sun:#f6c85f; --sun-soft:#fff0bd; --coral:#ed8b7e; --coral-soft:#fde0d8; --mint:#86c7ae; --mint-soft:#d9f1e5; --sky:#8cc8e8; --sky-soft:#dceff9; }
+    :root { --paper:#fff8e7; --ink:#343448; --blue:rgba(94,167,214,.18); --red:#c6545f; --green:#3f8068; --soft:#fffdf7; --violet:#7063ae; --violet-soft:#e4ddfa; --sun:#f6c85f; --sun-soft:#fff0bd; --coral:#ed8b7e; --coral-soft:#fde0d8; --mint:#86c7ae; --mint-soft:#d9f1e5; --sky:#8cc8e8; --sky-soft:#dceff9; --font:Verdana,"Trebuchet MS","Segoe UI",Arial,sans-serif; }
     * { box-sizing:border-box; }
     html { min-height:100%; background:var(--paper); }
-    body { margin:0; min-height:100dvh; color:var(--ink); font-family:"Segoe Print","Bradley Hand","Comic Sans MS",cursive; background-image:radial-gradient(circle at 93% 4%, rgba(246,200,95,.34) 0 78px, transparent 79px), radial-gradient(circle at 4% 92%, rgba(134,199,174,.24) 0 96px, transparent 97px), linear-gradient(90deg, transparent 0 35px, rgba(237,139,126,.24) 35px 37px, transparent 37px), repeating-linear-gradient(0deg, transparent 0 27px, var(--blue) 28px 29px); overflow-x:hidden; }
+    body { margin:0; min-height:100dvh; color:var(--ink); font-family:var(--font); background-image:radial-gradient(circle at 93% 4%, rgba(246,200,95,.34) 0 78px, transparent 79px), radial-gradient(circle at 4% 92%, rgba(134,199,174,.24) 0 96px, transparent 97px), linear-gradient(90deg, transparent 0 35px, rgba(237,139,126,.24) 35px 37px, transparent 37px), repeating-linear-gradient(0deg, transparent 0 27px, var(--blue) 28px 29px); overflow-x:hidden; }
     body::before { content:""; position:fixed; z-index:-1; inset:0; pointer-events:none; background:linear-gradient(135deg, rgba(255,255,255,.5), transparent 36%); }
     button,input { font:inherit; }
     button { border:2px solid var(--ink); border-radius:13px 11px 14px 10px; color:var(--ink); background:linear-gradient(145deg,#fffef9,var(--sun-soft)); padding:10px 15px; min-height:44px; cursor:pointer; box-shadow:3px 3px 0 rgba(52,52,72,.18); transition:transform .12s, background .12s, box-shadow .12s; }
@@ -19,7 +19,7 @@
     .app { width:min(100%,680px); min-height:100dvh; margin:auto; padding:18px 18px 28px 50px; display:flex; flex-direction:column; }
     header { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:10px; }
     h1,h2,p { margin:0; }
-    h1 { font-size:clamp(1.55rem,7vw,2.25rem); transform:rotate(-1deg); letter-spacing:.02em; color:var(--violet); text-shadow:2px 2px 0 rgba(246,200,95,.52); }
+    h1 { font-size:clamp(1.55rem,7vw,2.25rem); transform:rotate(-1deg); letter-spacing:.02em; color:var(--violet); text-shadow:2px 2px 0 rgba(246,200,95,.52); font-weight:800; }
     h2 { font-size:clamp(1.25rem,5vw,1.65rem); line-height:1.25; }
     .small-btn { padding:5px 9px; min-height:36px; background:var(--violet-soft); border-color:var(--violet); color:var(--violet); box-shadow:none; }
     main { flex:1; display:flex; flex-direction:column; }
@@ -32,7 +32,7 @@
     .choice:nth-child(3n) { border-color:#4b9177; background:linear-gradient(145deg,#fffefb,var(--mint-soft)); }
     .choice:nth-child(4n) { border-color:#c26759; background:linear-gradient(145deg,#fffefb,var(--coral-soft)); }
     .choice strong { font-size:1.22rem; }
-    .choice small { opacity:.72; font-family:system-ui,sans-serif; }
+    .choice small { opacity:.78; font-family:var(--font); }
     .back { justify-self:start; box-shadow:none; background:var(--violet-soft); border-color:var(--violet); color:var(--violet); }
     .word-preview { background:var(--sun-soft); border:2px dashed #b48628; padding:17px; border-radius:18px 12px 17px 13px; text-align:center; font-size:1.45rem; letter-spacing:.08em; min-height:74px; overflow-wrap:anywhere; color:#70500d; box-shadow:4px 4px 0 rgba(246,200,95,.3); }
     .form { max-width:520px; }
